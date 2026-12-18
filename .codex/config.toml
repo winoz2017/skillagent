@@ -1,0 +1,23 @@
+[mcp_servers.playwright]
+command = "npx"
+args = ["-y", "@playwright/mcp@latest", "--headless", "--isolated"]
+startup_timeout_sec = 60
+tool_timeout_sec = 120
+
+
+[agents]
+enabled = true
+max_threads = 4
+max_depth = 1
+
+
+[mcp_servers.figcraft]
+command = "/Users/hanyong5/mybox/05codex/19skill/.local/bin/figcraft-cli-0.21.0-macos-universal/figcraft-cli"
+args = [
+    "mcp",
+    "--headless",
+    "--automation-read-root",
+    "/Users/hanyong5/mybox/05codex/19skill/figcraft-project",
+    "--automation-write-root",
+    "/Users/hanyong5/mybox/05codex/19skill/figcraft-project"
+]
